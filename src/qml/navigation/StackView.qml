@@ -16,6 +16,14 @@ import org.kde.kirigami as Kirigami
 T.StackView {
     id: root
 
+    BackHandler.enabled: root.depth > 1
+    BackHandler.onActivated: {
+        // Handle back as "pop"
+        if (root.depth > 1 && !root.busy) {
+            root.pop();
+        }
+    }
+
     pushEnter: Transition {
         OpacityAnimator { from: 0; to: 1; duration: Kirigami.Units.longDuration; easing.type: Easing.OutCubic }
     }

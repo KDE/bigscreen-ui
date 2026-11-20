@@ -2,16 +2,12 @@
 // SPDX-License-Identifier: LGPL-2.0-or-later
 
 import QtQuick
-import QtQuick.Templates as T
 
 import org.kde.kirigami as Kirigami
 import org.kde.bigscreen.ui as BigscreenUI
 
 BigscreenUI.Page {
     id: root
-
-    BigscreenUI.BackHandler.enabled: visible
-    BigscreenUI.BackHandler.onActivated: T.StackView.view.pop()
 
     property int movieIndex: 3
     readonly property var movie: Artwork.movies[movieIndex]

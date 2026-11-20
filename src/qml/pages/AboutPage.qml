@@ -8,7 +8,6 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import QtQuick.Window
-import QtQuick.Templates as T
 
 import org.kde.kirigami as Kirigami
 import org.kde.coreaddons as Core
@@ -65,9 +64,6 @@ ScrollablePage {
     }
 
     title: i18nd("bigscreen-ui", "About %1", aboutData.displayName)
-
-    BackHandler.enabled: visible && (T.StackView.index ?? 0) > 0
-    BackHandler.onActivated: T.StackView.view.pop()
 
     // Focus arriving on the page goes on to the first entry
     onActiveFocusChanged: {

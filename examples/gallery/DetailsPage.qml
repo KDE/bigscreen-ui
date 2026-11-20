@@ -2,7 +2,6 @@
 // SPDX-License-Identifier: LGPL-2.0-or-later
 
 import QtQuick
-import QtQuick.Templates as T
 
 import org.kde.bigscreen.ui as BigscreenUI
 
@@ -17,9 +16,6 @@ BigscreenUI.Page {
     property alias description: hero.description
 
     default property alias actions: hero.actions
-
-    BigscreenUI.BackHandler.enabled: visible
-    BigscreenUI.BackHandler.onActivated: T.StackView.view.pop()
 
     background: BigscreenUI.BackdropImage {
         source: root.source

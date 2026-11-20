@@ -131,9 +131,6 @@ BigscreenUI.ApplicationWindow {
         BigscreenUI.ScrollablePage {
             title: "A pushed page"
 
-            BigscreenUI.BackHandler.enabled: visible
-            BigscreenUI.BackHandler.onActivated: root.pageStack.pop()
-
             ColumnLayout {
                 spacing: Kirigami.Units.gridUnit * 2
 
