@@ -30,6 +30,22 @@ import org.kde.kirigami as Kirigami
        onClicked: player.play(episode.url)
    }
    \endcode
+
+   Items declared inside the card are drawn on the artwork:
+
+   \code
+   BigscreenUI.MediaCard {
+       artworkColor: Kirigami.Theme.alternateBackgroundColor
+       text: app.name
+
+       Kirigami.Icon {
+           anchors.centerIn: parent
+           width: Kirigami.Units.iconSizes.enormous
+           height: width
+           source: app.icon
+       }
+   }
+   \endcode
  */
 T.ItemDelegate {
     id: root
@@ -71,6 +87,18 @@ T.ItemDelegate {
        such as a folder or a generic video icon.
      */
     property string placeholderIconName
+
+    /*!
+       \brief The color of the artwork's background, seen while there is no image.
+       \default Kirigami.Theme.alternateBackgroundColor
+     */
+    property alias artworkColor: artwork.color
+
+    /*!
+       \qmlproperty list<QtObject> artworkContent
+       \brief Items drawn on the artwork.
+     */
+    default property alias artworkContent: artworkContentItem.data
 
     /*!
        \qmlproperty ShadowedImage artworkItem
@@ -115,7 +143,7 @@ T.ItemDelegate {
             width: root.artworkWidth
             height: root.artworkHeight
 
-            radius: Kirigami.Units.cornerRadius * 2
+            radius: Units.cardCornerRadius
             color: Kirigami.Theme.alternateBackgroundColor
             fillMode: Image.PreserveAspectCrop
             asynchronous: true
@@ -148,6 +176,12 @@ T.ItemDelegate {
                     source: root.placeholderIconName
                     opacity: 0.6
                 }
+            }
+
+            Item {
+                id: artworkContentItem
+                anchors.fill: parent
+                anchors.margins: artwork.border.width
             }
 
             ProgressBar {
