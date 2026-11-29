@@ -1,0 +1,136 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the bigscreen-ui package.
+#
+# SPDX-FileCopyrightText: 2026 freek <freekdekruijf@kde.nl>
+msgid ""
+msgstr ""
+"Project-Id-Version: bigscreen-ui\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-24 00:23+0000\n"
+"PO-Revision-Date: 2026-11-28 14:27+0100\n"
+"Last-Translator: freek <freekdekruijf@kde.nl>\n"
+"Language-Team: \n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 26.04.1\n"
+
+#: qml/delegates/AboutDelegate.qml:32 qml/pages/AboutPage.qml:66
+#, kde-format
+msgid "About %1"
+msgstr "Info over %1"
+
+#: qml/delegates/AboutDelegate.qml:33
+#, kde-format
+msgid "Version %1"
+msgstr "Versie %1"
+
+#: qml/delegates/ColorSchemeDelegate.qml:13
+#, kde-format
+msgid "Color scheme"
+msgstr "Kleurenschema"
+
+#: qml/overlays/QuitDialog.qml:16
+#, kde-format
+msgid "Quit %1?"
+msgstr "Afsluiten %1?"
+
+#: qml/overlays/QuitDialog.qml:24
+#, kde-format
+msgid "Quit"
+msgstr "Afsluiten"
+
+#: qml/pages/AboutPage.qml:129
+#, kde-format
+msgid "License"
+msgid_plural "Licenses"
+msgstr[0] "Licentie"
+msgstr[1] "Licenties"
+
+#: qml/pages/AboutPage.qml:145
+#, kde-format
+msgid "Links"
+msgstr "Koppelingen"
+
+#: qml/pages/AboutPage.qml:152
+#, kde-format
+msgid "Homepage"
+msgstr "Homepagina"
+
+#: qml/pages/AboutPage.qml:153
+#, kde-format
+msgid "Report a Bug"
+msgstr "Een bug rapporteren"
+
+#: qml/pages/AboutPage.qml:154
+#, kde-format
+msgid "Source Code"
+msgstr "Broncode"
+
+#: qml/pages/AboutPage.qml:155
+#, kde-format
+msgid "Get Involved"
+msgstr "Doe mee"
+
+#: qml/pages/AboutPage.qml:156
+#, kde-format
+msgid "Donate"
+msgstr "Doneer"
+
+#: qml/pages/AboutPage.qml:171
+#, kde-format
+msgid "Libraries in Use"
+msgstr "Bibliotheken in gebruik"
+
+#: qml/pages/AboutPage.qml:201
+#, kde-format
+msgid "Authors"
+msgstr "Auteurs"
+
+#: qml/pages/AboutPage.qml:206
+#, kde-format
+msgid "Credits"
+msgstr "Dankbetuigingen"
+
+#: qml/pages/AboutPage.qml:211
+#, kde-format
+msgid "Translators"
+msgstr "Vertalers"
+
+#: qml/pages/AboutPage.qml:220
+#, kde-format
+msgctxt "@info Platform name"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: qml/pages/AboutPage.qml:223
+#, kde-format
+msgctxt "Linux packaging format"
+msgid "Unknown/Default"
+msgstr "Onbekend/standaard"
+
+#: qml/pages/AboutPage.qml:225
+#, kde-format
+msgctxt "Linux packaging format"
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: qml/pages/AboutPage.qml:227
+#, kde-format
+msgctxt "Linux packaging format"
+msgid "Snap"
+msgstr "Snap"
+
+#: qml/pages/AboutPage.qml:232
+#, kde-format
+msgctxt "@info"
+msgid "Underlying platform."
+msgstr "Onderliggend platform."
+
+#: qml/pages/AboutPage.qml:233
+#, kde-format
+msgctxt "@info"
+msgid "Distribution method."
+msgstr "Distributiemethode."
