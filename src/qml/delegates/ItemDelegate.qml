@@ -42,8 +42,11 @@ T.ItemDelegate {
 
     topInset: TableView.view ? 0 : Math.ceil(Kirigami.Units.mediumSpacing / 2)
     bottomInset: TableView.view ? 0 : Math.ceil(Kirigami.Units.mediumSpacing / 2)
-    leftInset: TableView.view ? 0 : Kirigami.Units.smallSpacing
-    rightInset: TableView.view ? 0 : Kirigami.Units.smallSpacing
+
+    // A table or vertical list lines its rows up with its own margins, so it needs no side inset
+    readonly property bool __fillsRowWidth: !!TableView.view || ListView.view?.orientation === ListView.Vertical
+    leftInset: __fillsRowWidth ? 0 : Kirigami.Units.smallSpacing
+    rightInset: __fillsRowWidth ? 0 : Kirigami.Units.smallSpacing
 
     focusPolicy: Qt.StrongFocus
     hoverEnabled: true

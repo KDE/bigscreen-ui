@@ -9,7 +9,7 @@ import org.kde.kirigami as Kirigami
    \qmltype ListView
    \inqmlmodule org.kde.bigscreen.ui
 
-   \brief A vertically scrolling list of rows, such as ButtonDelegates, lined up with the page's content margins.
+   \brief A vertically scrolling list of rows, such as ButtonDelegates, whose backgrounds line up with the page's content margins.
  */
 ListView {
     id: root
@@ -19,11 +19,11 @@ ListView {
      */
     readonly property real rowWidth: width - leftMargin - rightMargin
 
-    // Room around the rows for the focused row's effect
+    // Room above the rows for the top edge fade
     readonly property real __focusRoom: Kirigami.Units.gridUnit
 
-    leftMargin: SafeArea.margins.left - __focusRoom
-    rightMargin: SafeArea.margins.right - __focusRoom
+    leftMargin: SafeArea.margins.left
+    rightMargin: SafeArea.margins.right
     topMargin: __focusRoom
     bottomMargin: SafeArea.margins.bottom
 
