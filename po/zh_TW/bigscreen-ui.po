@@ -1,0 +1,135 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the bigscreen-ui package.
+#
+# SPDX-FileCopyrightText: 2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: bigscreen-ui\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-24 00:23+0000\n"
+"PO-Revision-Date: 2026-12-02 18:21+0900\n"
+"Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
+"Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Lokalize 27.03.70\n"
+
+#: qml/delegates/AboutDelegate.qml:32 qml/pages/AboutPage.qml:66
+#, kde-format
+msgid "About %1"
+msgstr "關於 %1"
+
+#: qml/delegates/AboutDelegate.qml:33
+#, kde-format
+msgid "Version %1"
+msgstr "版本 %1"
+
+#: qml/delegates/ColorSchemeDelegate.qml:13
+#, kde-format
+msgid "Color scheme"
+msgstr "配色方案"
+
+#: qml/overlays/QuitDialog.qml:16
+#, kde-format
+msgid "Quit %1?"
+msgstr "要離開 %1 嗎？"
+
+#: qml/overlays/QuitDialog.qml:24
+#, kde-format
+msgid "Quit"
+msgstr "離開"
+
+#: qml/pages/AboutPage.qml:129
+#, kde-format
+msgid "License"
+msgid_plural "Licenses"
+msgstr[0] "授權條款"
+
+#: qml/pages/AboutPage.qml:145
+#, kde-format
+msgid "Links"
+msgstr "連結"
+
+#: qml/pages/AboutPage.qml:152
+#, kde-format
+msgid "Homepage"
+msgstr "首頁"
+
+#: qml/pages/AboutPage.qml:153
+#, kde-format
+msgid "Report a Bug"
+msgstr "回報問題"
+
+#: qml/pages/AboutPage.qml:154
+#, kde-format
+msgid "Source Code"
+msgstr "原始碼"
+
+#: qml/pages/AboutPage.qml:155
+#, kde-format
+msgid "Get Involved"
+msgstr "參與"
+
+#: qml/pages/AboutPage.qml:156
+#, kde-format
+msgid "Donate"
+msgstr "捐款"
+
+#: qml/pages/AboutPage.qml:171
+#, kde-format
+msgid "Libraries in Use"
+msgstr "使用函式庫"
+
+#: qml/pages/AboutPage.qml:201
+#, kde-format
+msgid "Authors"
+msgstr "作者群"
+
+#: qml/pages/AboutPage.qml:206
+#, kde-format
+msgid "Credits"
+msgstr "致謝"
+
+#: qml/pages/AboutPage.qml:211
+#, kde-format
+msgid "Translators"
+msgstr "翻譯者"
+
+#: qml/pages/AboutPage.qml:220
+#, kde-format
+msgctxt "@info Platform name"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: qml/pages/AboutPage.qml:223
+#, kde-format
+msgctxt "Linux packaging format"
+msgid "Unknown/Default"
+msgstr "未知/預設"
+
+#: qml/pages/AboutPage.qml:225
+#, kde-format
+msgctxt "Linux packaging format"
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: qml/pages/AboutPage.qml:227
+#, kde-format
+msgctxt "Linux packaging format"
+msgid "Snap"
+msgstr "Snap"
+
+#: qml/pages/AboutPage.qml:232
+#, kde-format
+msgctxt "@info"
+msgid "Underlying platform."
+msgstr "基底平台。"
+
+#: qml/pages/AboutPage.qml:233
+#, kde-format
+msgctxt "@info"
+msgid "Distribution method."
+msgstr "發佈方式。"
