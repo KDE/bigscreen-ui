@@ -3,7 +3,6 @@
 # This file is distributed under the same license as the bigscreen-ui package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: bigscreen-ui\n"
@@ -47,8 +46,8 @@ msgstr "Çiqiş"
 #, kde-format
 msgid "License"
 msgid_plural "Licenses"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Litsenziya"
+msgstr[1] "Litsenziyalar"
 
 #: qml/pages/AboutPage.qml:145
 #, kde-format

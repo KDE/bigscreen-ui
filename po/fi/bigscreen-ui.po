@@ -1,0 +1,136 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the bigscreen-ui package.
+# SPDX-FileCopyrightText: 2026 Tommi Nieminen <translator@legisign.org>
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: bigscreen-ui\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-24 00:23+0000\n"
+"PO-Revision-Date: 2026-11-29 21:41+0200\n"
+"Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
+"Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#: qml/delegates/AboutDelegate.qml:32 qml/pages/AboutPage.qml:66
+#, kde-format
+msgid "About %1"
+msgstr "%1 – tietoa"
+
+#: qml/delegates/AboutDelegate.qml:33
+#, kde-format
+msgid "Version %1"
+msgstr "Versio %1"
+
+#: qml/delegates/ColorSchemeDelegate.qml:13
+#, kde-format
+msgid "Color scheme"
+msgstr "Väriteema"
+
+#: qml/overlays/QuitDialog.qml:16
+#, kde-format
+msgid "Quit %1?"
+msgstr "Lopetetaanko %1?"
+
+#: qml/overlays/QuitDialog.qml:24
+#, kde-format
+msgid "Quit"
+msgstr "Lopeta"
+
+#: qml/pages/AboutPage.qml:129
+#, kde-format
+msgid "License"
+msgid_plural "Licenses"
+msgstr[0] "Lisenssi"
+msgstr[1] "Lisenssit"
+
+#: qml/pages/AboutPage.qml:145
+#, kde-format
+msgid "Links"
+msgstr "Linkit"
+
+#: qml/pages/AboutPage.qml:152
+#, kde-format
+msgid "Homepage"
+msgstr "Kotisivu"
+
+#: qml/pages/AboutPage.qml:153
+#, kde-format
+msgid "Report a Bug"
+msgstr "Ilmoita viasta"
+
+#: qml/pages/AboutPage.qml:154
+#, kde-format
+msgid "Source Code"
+msgstr "Lähdekoodi"
+
+#: qml/pages/AboutPage.qml:155
+#, kde-format
+msgid "Get Involved"
+msgstr "Osallistu"
+
+#: qml/pages/AboutPage.qml:156
+#, kde-format
+msgid "Donate"
+msgstr "Lahjoita"
+
+#: qml/pages/AboutPage.qml:171
+#, kde-format
+msgid "Libraries in Use"
+msgstr "Käytettävät kirjastot"
+
+#: qml/pages/AboutPage.qml:201
+#, kde-format
+msgid "Authors"
+msgstr "Tekijät"
+
+#: qml/pages/AboutPage.qml:206
+#, kde-format
+msgid "Credits"
+msgstr "Kiitokset"
+
+#: qml/pages/AboutPage.qml:211
+#, kde-format
+msgid "Translators"
+msgstr "Kääntäjät"
+
+#: qml/pages/AboutPage.qml:220
+#, kde-format
+msgctxt "@info Platform name"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: qml/pages/AboutPage.qml:223
+#, kde-format
+msgctxt "Linux packaging format"
+msgid "Unknown/Default"
+msgstr "Tuntematon/oletus"
+
+#: qml/pages/AboutPage.qml:225
+#, kde-format
+msgctxt "Linux packaging format"
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: qml/pages/AboutPage.qml:227
+#, kde-format
+msgctxt "Linux packaging format"
+msgid "Snap"
+msgstr "Snap"
+
+#: qml/pages/AboutPage.qml:232
+#, kde-format
+msgctxt "@info"
+msgid "Underlying platform."
+msgstr "Alusta."
+
+#: qml/pages/AboutPage.qml:233
+#, kde-format
+msgctxt "@info"
+msgid "Distribution method."
+msgstr "Jakelutapa."
