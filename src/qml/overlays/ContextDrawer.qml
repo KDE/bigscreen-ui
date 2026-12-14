@@ -107,6 +107,7 @@ T.Popup {
 
         T.Control {
             id: headerControl
+            z: 1
             visible: contentItem
             implicitWidth: implicitContentWidth + leftPadding + rightPadding
             implicitHeight: implicitContentHeight + topPadding + bottomPadding
