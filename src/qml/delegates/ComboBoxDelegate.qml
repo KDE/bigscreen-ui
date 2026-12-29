@@ -80,6 +80,16 @@ ItemDelegate {
     property alias valueRole: combobox.valueRole
 
     /*!
+       \brief This property holds an optional role that contains an icon for each item in the list.
+    */
+    property string iconRole
+
+    /*!
+       \brief This property holds an optional role that contains a description for each item in the list.
+    */
+    property string descriptionRole
+
+    /*!
        \qmlproperty int currentIndex
        \brief This property holds the \l {ComboBox::currentIndex} {currentIndex} of the internal ComboBox.
 
@@ -269,6 +279,8 @@ ItemDelegate {
                 delegate: ButtonDelegate {
                     width: ListView.view.width - ListView.view.leftMargin - ListView.view.rightMargin
                     text: root.textRole ? (Array.isArray(root.model) ? modelData[root.textRole] : model[root.textRole]) : modelData
+                    description: root.descriptionRole && !Array.isArray(root.model) ? model[root.descriptionRole] : ""
+                    icon.name: root.iconRole && !Array.isArray(root.model) ? model[root.iconRole] : ""                    
 
                     onClicked: {
                         root.currentIndex = index;
