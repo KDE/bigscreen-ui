@@ -23,8 +23,6 @@ T.DialogButtonBox {
     implicitHeight: Math.max(implicitBackgroundHeight + topInset + bottomInset,
                              implicitContentHeight + topPadding + bottomPadding)
 
-    required property var dialog
-
     visible: count > 0
 
     topPadding: Kirigami.Units.gridUnit
@@ -35,8 +33,6 @@ T.DialogButtonBox {
 
     spacing: Kirigami.Units.mediumSpacing
     position: T.DialogButtonBox.Footer
-
-    standardButtons: root.dialog.standardButtons
 
     // Focus arriving on the box goes to its first button
     onActiveFocusChanged: {
